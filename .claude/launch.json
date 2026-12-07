@@ -1,0 +1,21 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "nutri-erp",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "nutri-erp/server.js"
+      ],
+      "port": 8069
+    },
+    {
+      "name": "nutri-scm",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "nutri-scm-app/server.js"
+      ],
+      "port": 8070
+    }
+  ]
+}

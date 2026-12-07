@@ -1,0 +1,4 @@
+# Llave de firma y salidas de compilación
+keystore.properties
+*.jks
+build/

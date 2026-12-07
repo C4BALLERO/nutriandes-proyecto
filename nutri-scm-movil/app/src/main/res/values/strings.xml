@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NutriSCM</string>
+    <string name="sc_short">Servidor</string>
+    <string name="sc_long">Cambiar servidor</string>
+</resources>

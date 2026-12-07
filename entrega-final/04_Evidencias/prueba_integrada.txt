@@ -1,0 +1,29 @@
+✔ SCM conectado al ERP; productos 3 lotes 8
+✔ RBAC: recolector no planifica
+✔ Webhook sin firma válida: 401
+✔ API puente sin clave: 401
+✔ Recolección registrada; reenvío sin conexión no duplica
+✔ RS-02: 9,8 °C queda Observada
+✔ ERP recibió recepción en borrador RC-261207-2
+✔ Evento firmado: lote LC-2612-000 en Cuarentena vinculado a RC-261207-2
+✔ Certificado aprobado en ERP → calidad del productor actualizada en SCM
+✔ RS-01: productor inhabilitado no se programa
+✔ Plan: Yogur natural 1 L 0 u (límite Ninguno, Suavizamiento exponencial estacional, WAPE 3.7 %) | Queso fresco 500 g 24 u (límite Ninguno, Suavizamiento exponencial estacional, WAPE 3.8 %)
+✔ Ajuste del planificador respeta RS-03/RS-04
+✔ ERP recibió 1 orden(es) de producción en borrador de PL-2026-50-v1
+✔ ERP produjo MO/0001 → lote en Cuarentena (RN-01), costo u. 25.5
+✔ RS-05: compra en borrador en ERP: Envase de yogur 1 L
+✔ Viaje PD/0001 paradas: 1.Restaurante El Prado → 2.Supermercados Hipermaxi S.A. 4.4 km
+✔ RS-06: RS-06: 15 min fuera de 2–6 °C
+✔ POD bloqueado mientras el viaje está detenido
+✔ ERP: actividad de revisión para Calidad (RS-06)
+✔ RN-06 en la app: sin receptor no cierra
+✔ POD enviados → entregas validadas en ERP → paradas cerradas
+✔ Viaje cerrado
+✔ RS-07 simulacro: Restaurante El Prado 30 u, Supermercados Hipermaxi S.A. 120 u → cerrado en 0 min
+✔ Trazabilidad hasta la finca: P-014 RC-261207-2
+✔ KPIs: {"merma":0,"scrapped":0,"produced":612,"otif":100,"deliveries":2,"cold":20,"readings":5,"wape":3.7,"method":"Suavizamiento exponencial estacional","quality":90.9,"recallMinutes":0}
+✔ Alertas: RS-01, RS-02, RS-04, RS-05
+✔ Bitácora íntegra: 23 registros; 5 lecturas encadenadas
+
+PRUEBA INTEGRADA: OK

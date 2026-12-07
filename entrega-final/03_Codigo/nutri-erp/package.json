@@ -1,0 +1,13 @@
+{
+  "name": "nutri-erp",
+  "version": "1.0.0",
+  "description": "NutriERP para NutriAndes S.R.L.: calidad de lotes, crédito, despacho con POD, facturación y cobranza (reglas RN-01 a RN-08).",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/rules.test.js",
+    "ventasmart": "node ventasmart_client.js"
+  },
+  "engines": { "node": ">=20" }
+}

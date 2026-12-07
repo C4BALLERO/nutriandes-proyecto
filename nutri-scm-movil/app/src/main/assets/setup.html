@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NutriSCM · Servidor</title>
+<style>
+  :root { --navy: #0f2350; --navy2: #1b3a7a; --red: #c8102e; --ink: #14203d; --muted: #5b6785; --line: #d9deea; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; min-height: 100%; }
+  body { font: 16px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: #f4f6fb; }
+  header { background: linear-gradient(160deg, var(--navy) 0%, var(--navy2) 100%); color: #fff; padding: 28px 22px 22px; position: relative; }
+  header::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 6px;
+    background: repeating-linear-gradient(90deg, var(--red) 0 18px, #fff 18px 24px, var(--navy2) 24px 42px, #fff 42px 48px); }
+  .brand { display: flex; align-items: center; gap: 14px; }
+  .logo { width: 52px; height: 52px; border-radius: 14px; background: linear-gradient(150deg, #e0233f, #8e0b20); display: grid; place-items: center; flex: none; }
+  h1 { margin: 0; font-size: 22px; letter-spacing: .2px; }
+  header p { margin: 2px 0 0; opacity: .82; font-size: 14px; }
+  main { padding: 20px 18px 32px; max-width: 520px; margin: 0 auto; }
+  .card { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 18px; box-shadow: 0 6px 20px rgba(15, 35, 80, .06); }
+  label { display: block; font-weight: 600; font-size: 14px; margin-bottom: 8px; }
+  input { width: 100%; font: inherit; font-size: 18px; padding: 13px 14px; border: 1.5px solid var(--line); border-radius: 12px; color: var(--ink); background: #fbfcff; }
+  input:focus { outline: none; border-color: var(--navy2); box-shadow: 0 0 0 3px rgba(27, 58, 122, .18); }
+  .hint { color: var(--muted); font-size: 13px; margin: 8px 0 0; }
+  button { width: 100%; font: inherit; font-weight: 700; font-size: 16px; padding: 14px; border-radius: 12px; border: 0; margin-top: 16px; cursor: pointer; }
+  .pri { background: var(--red); color: #fff; }
+  .pri:active { background: #a50d26; }
+  .sec { background: #fff; color: var(--navy); border: 1.5px solid var(--navy); margin-top: 10px; }
+  .err { display: none; background: #fdecee; border: 1px solid #f3b8c1; color: #8e0b20; border-radius: 12px; padding: 12px 14px; font-size: 14px; margin-bottom: 14px; word-break: break-word; }
+  .err.on { display: block; }
+  h2 { font-size: 15px; margin: 24px 0 8px; color: var(--navy); }
+  ol { margin: 0; padding-left: 20px; color: var(--muted); font-size: 14px; }
+  ol li { margin-bottom: 6px; }
+  code { font: 13px ui-monospace, Consolas, monospace; background: #eef1f8; padding: 1px 5px; border-radius: 6px; color: var(--ink); }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <div class="logo" aria-hidden="true">
+      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/>
+        <path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62l-3.48-4.35A1 1 0 0 0 17.52 8H14"/>
+        <circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/>
+      </svg>
+    </div>
+    <div>
+      <h1>NutriSCM</h1>
+      <p>NutriAndes S.R.L. · Recolector y transportista</p>
+    </div>
+  </div>
+</header>
+<main>
+  <div class="err" id="err" role="alert"></div>
+  <form class="card" id="f" novalidate>
+    <label for="url">Dirección del servidor NutriSCM</label>
+    <input id="url" name="url" inputmode="url" autocomplete="off" autocapitalize="off" spellcheck="false"
+           placeholder="192.168.1.20:8070" required>
+    <p class="hint">IP de la computadora donde corre NutriSCM y el puerto (normalmente <code>8070</code>).</p>
+    <button class="pri" type="submit">Conectar</button>
+    <button class="sec" type="button" id="retry" hidden>Reintentar</button>
+  </form>
+
+  <h2>¿Dónde encuentro la dirección?</h2>
+  <ol>
+    <li>En la computadora, inicie NutriSCM (<code>npm start</code>).</li>
+    <li>Abra PowerShell y escriba <code>ipconfig</code>. Use la «Dirección IPv4» de la red Wi-Fi, por ejemplo <code>192.168.1.20</code>.</li>
+    <li>El teléfono debe estar en la misma red Wi-Fi.</li>
+    <li>Ingrese con su usuario de recolector o transportista.</li>
+  </ol>
+  <p class="hint">Sin señal, la app guarda los registros en el teléfono y los envía al volver la conexión.</p>
+</main>
+<script>
+  (function () {
+    var q = new URLSearchParams(location.search);
+    var input = document.getElementById('url');
+    var err = document.getElementById('err');
+    var saved = q.get('url');
+    if (saved) input.value = saved.replace(/^http:\/\//i, '');
+    if (q.get('err')) {
+      err.textContent = q.get('err');
+      err.classList.add('on');
+      if (saved) document.getElementById('retry').hidden = false;
+    }
+    document.getElementById('f').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var v = input.value.trim();
+      if (!v) { input.focus(); return; }
+      location.href = 'nscm://save?url=' + encodeURIComponent(v);
+    });
+    document.getElementById('retry').addEventListener('click', function () {
+      location.href = 'nscm://retry';
+    });
+  })();
+</script>
+</body>
+</html>

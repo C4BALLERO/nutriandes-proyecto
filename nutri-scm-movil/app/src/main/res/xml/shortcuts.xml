@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="servidor"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/sc_short"
+        android:shortcutLongLabel="@string/sc_long">
+        <intent
+            android:action="bo.com.nutriandes.scm.CONFIG"
+            android:targetPackage="bo.com.nutriandes.scm"
+            android:targetClass="bo.com.nutriandes.scm.MainActivity" />
+    </shortcut>
+</shortcuts>

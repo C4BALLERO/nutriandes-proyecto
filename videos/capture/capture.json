@@ -1,0 +1,887 @@
+{
+ "shots": {
+  "d01-login": {
+   "w": 1920,
+   "h": 1080,
+   "note": ""
+  },
+  "d02-login-filled": {
+   "w": 1920,
+   "h": 1080,
+   "note": ""
+  },
+  "d03-torre": {
+   "w": 1920,
+   "h": 1080,
+   "note": ""
+  },
+  "m01-recolector": {
+   "w": 390,
+   "h": 844,
+   "note": ""
+  },
+  "m02-recolector-lleno": {
+   "w": 390,
+   "h": 844,
+   "note": ""
+  },
+  "m03-recolector-observada": {
+   "w": 390,
+   "h": 844,
+   "note": ""
+  },
+  "d04-acopio": {
+   "w": 1920,
+   "h": 1080,
+   "note": ""
+  },
+  "d05-acopio-enviada": {
+   "w": 1920,
+   "h": 1080,
+   "note": ""
+  },
+  "e01-erp-borrador": {
+   "w": 1920,
+   "h": 1080,
+   "note": ""
+  },
+  "e02-erp-confirmado": {
+   "w": 1920,
+   "h": 1080,
+   "note": ""
+  },
+  "e03-erp-lotes": {
+   "w": 1920,
+   "h": 1080,
+   "note": ""
+  },
+  "d06-acopio-lote": {
+   "w": 1920,
+   "h": 1080,
+   "note": ""
+  },
+  "d07-plan": {
+   "w": 1920,
+   "h": 1080,
+   "note": ""
+  },
+  "d08-plan-version": {
+   "w": 1920,
+   "h": 1080,
+   "note": ""
+  },
+  "d09-plan-aprobado": {
+   "w": 1920,
+   "h": 1080,
+   "note": ""
+  },
+  "e04-erp-produccion": {
+   "w": 1920,
+   "h": 1080,
+   "note": ""
+  },
+  "d10-inventario": {
+   "w": 1920,
+   "h": 1080,
+   "note": ""
+  },
+  "d11-dist-nuevo": {
+   "w": 1920,
+   "h": 1080,
+   "note": ""
+  },
+  "d12-dist-viaje": {
+   "w": 1920,
+   "h": 1080,
+   "note": ""
+  },
+  "d13-dist-detenido": {
+   "w": 1920,
+   "h": 1080,
+   "note": ""
+  },
+  "d14-dist-calidad": {
+   "w": 1920,
+   "h": 1080,
+   "note": ""
+  },
+  "d15-dist-liberado": {
+   "w": 1920,
+   "h": 1080,
+   "note": ""
+  },
+  "m04-transportista": {
+   "w": 390,
+   "h": 844,
+   "note": ""
+  },
+  "m05-transportista-firma": {
+   "w": 390,
+   "h": 844,
+   "note": ""
+  },
+  "m06-transportista-entregado": {
+   "w": 390,
+   "h": 844,
+   "note": ""
+  },
+  "d16-traza-buscar": {
+   "w": 1920,
+   "h": 1080
+  },
+  "d17-traza": {
+   "w": 1920,
+   "h": 1080,
+   "note": ""
+  },
+  "d18-retiro": {
+   "w": 1920,
+   "h": 1080,
+   "note": ""
+  },
+  "d19-retiro-cerrado": {
+   "w": 1920,
+   "h": 1080,
+   "note": ""
+  },
+  "d20-bitacora": {
+   "w": 1920,
+   "h": 1080,
+   "note": ""
+  },
+  "d21-torre-final": {
+   "w": 1920,
+   "h": 1080,
+   "note": ""
+  }
+ },
+ "actions": [
+  {
+   "shot": "d01-login",
+   "kind": "type",
+   "label": "usuario",
+   "box": {
+    "x": 798,
+    "y": 495,
+    "w": 324,
+    "h": 36
+   }
+  },
+  {
+   "shot": "d02-login-filled",
+   "kind": "click",
+   "label": "Ingresar",
+   "box": {
+    "x": 798,
+    "y": 613,
+    "w": 324,
+    "h": 33
+   }
+  },
+  {
+   "shot": "d03-torre",
+   "kind": "focus",
+   "label": "kpis",
+   "box": {
+    "x": 276,
+    "y": 85,
+    "w": 1264,
+    "h": 227
+   }
+  },
+  {
+   "shot": "d03-torre",
+   "kind": "focus",
+   "label": "alertas",
+   "box": {
+    "x": 276,
+    "y": 327,
+    "w": 1264,
+    "h": 249
+   }
+  },
+  {
+   "shot": "m01-recolector",
+   "kind": "focus",
+   "label": "formulario",
+   "box": {
+    "x": 29,
+    "y": 204,
+    "w": 332,
+    "h": 211
+   }
+  },
+  {
+   "shot": "m02-recolector-lleno",
+   "kind": "click",
+   "label": "Registrar recolección",
+   "box": {
+    "x": 29,
+    "y": 367,
+    "w": 332,
+    "h": 48
+   }
+  },
+  {
+   "shot": "m03-recolector-observada",
+   "kind": "click",
+   "label": "Registrar recolección",
+   "box": {
+    "x": 29,
+    "y": 483,
+    "w": 332,
+    "h": 48
+   }
+  },
+  {
+   "shot": "m03-recolector-observada",
+   "kind": "focus",
+   "label": "Observada",
+   "box": {
+    "x": 278,
+    "y": 265,
+    "w": 83,
+    "h": 23
+   }
+  },
+  {
+   "shot": "d03-torre",
+   "kind": "click",
+   "label": "Acopio y productores",
+   "box": {
+    "x": 10,
+    "y": 138,
+    "w": 228,
+    "h": 37
+   }
+  },
+  {
+   "shot": "d04-acopio",
+   "kind": "focus",
+   "label": "RS-02",
+   "box": {
+    "x": 795,
+    "y": 359,
+    "w": 61,
+    "h": 22
+   }
+  },
+  {
+   "shot": "d04-acopio",
+   "kind": "click",
+   "label": "Enviar a planta",
+   "box": {
+    "x": 1371,
+    "y": 309,
+    "w": 116,
+    "h": 29
+   }
+  },
+  {
+   "shot": "e01-erp-borrador",
+   "kind": "click",
+   "label": "Confirmar",
+   "box": {
+    "x": 1212,
+    "y": 252,
+    "w": 92,
+    "h": 33
+   }
+  },
+  {
+   "shot": "e02-erp-confirmado",
+   "kind": "focus",
+   "label": "lote",
+   "box": {
+    "x": 276,
+    "y": 150,
+    "w": 1264,
+    "h": 136
+   }
+  },
+  {
+   "shot": "e03-erp-lotes",
+   "kind": "focus",
+   "label": "lote nuevo",
+   "box": {
+    "x": 277,
+    "y": 544,
+    "w": 1262,
+    "h": 43
+   }
+  },
+  {
+   "shot": "d06-acopio-lote",
+   "kind": "focus",
+   "label": "Lote creado",
+   "box": {
+    "x": 884,
+    "y": 311,
+    "w": 93,
+    "h": 22
+   }
+  },
+  {
+   "shot": "d06-acopio-lote",
+   "kind": "click",
+   "label": "Planificación",
+   "box": {
+    "x": 10,
+    "y": 176,
+    "w": 228,
+    "h": 37
+   }
+  },
+  {
+   "shot": "d07-plan",
+   "kind": "focus",
+   "label": "cálculo",
+   "box": {
+    "x": 293,
+    "y": 222,
+    "w": 607,
+    "h": 327
+   }
+  },
+  {
+   "shot": "d07-plan",
+   "kind": "focus",
+   "label": "pronóstico",
+   "box": {
+    "x": 916,
+    "y": 222,
+    "w": 607,
+    "h": 70
+   }
+  },
+  {
+   "shot": "d07-plan",
+   "kind": "click",
+   "label": "Guardar versión del plan",
+   "box": {
+    "x": 1356,
+    "y": 1015,
+    "w": 184,
+    "h": 33
+   }
+  },
+  {
+   "shot": "d08-plan-version",
+   "kind": "click",
+   "label": "Aprobar y enviar a NutriERP",
+   "box": {
+    "x": 1237,
+    "y": 964,
+    "w": 200,
+    "h": 29
+   }
+  },
+  {
+   "shot": "d09-plan-aprobado",
+   "kind": "focus",
+   "label": "versiones",
+   "box": {
+    "x": 276,
+    "y": 862,
+    "w": 1264,
+    "h": 154
+   }
+  },
+  {
+   "shot": "e04-erp-produccion",
+   "kind": "focus",
+   "label": "orden",
+   "box": {
+    "x": 276,
+    "y": 302,
+    "w": 1264,
+    "h": 145
+   }
+  },
+  {
+   "shot": "d09-plan-aprobado",
+   "kind": "click",
+   "label": "Vida útil e insumos",
+   "box": {
+    "x": 10,
+    "y": 214,
+    "w": 228,
+    "h": 37
+   }
+  },
+  {
+   "shot": "d10-inventario",
+   "kind": "click",
+   "label": "Revisar reorden",
+   "box": {
+    "x": 1396,
+    "y": 358,
+    "w": 127,
+    "h": 33
+   }
+  },
+  {
+   "shot": "d10-inventario",
+   "kind": "focus",
+   "label": "riesgo",
+   "box": {
+    "x": 276,
+    "y": 85,
+    "w": 1264,
+    "h": 223
+   }
+  },
+  {
+   "shot": "d10-inventario",
+   "kind": "focus",
+   "label": "insumos",
+   "box": {
+    "x": 276,
+    "y": 345,
+    "w": 1264,
+    "h": 286
+   }
+  },
+  {
+   "shot": "d10-inventario",
+   "kind": "click",
+   "label": "Distribución y frío",
+   "box": {
+    "x": 10,
+    "y": 252,
+    "w": 228,
+    "h": 37
+   }
+  },
+  {
+   "shot": "d11-dist-nuevo",
+   "kind": "click",
+   "label": "Crear viaje",
+   "box": {
+    "x": 708,
+    "y": 214,
+    "w": 193,
+    "h": 30
+   }
+  },
+  {
+   "shot": "d12-dist-viaje",
+   "kind": "focus",
+   "label": "paradas",
+   "box": {
+    "x": 293,
+    "y": 468,
+    "w": 607,
+    "h": 118
+   }
+  },
+  {
+   "shot": "d12-dist-viaje",
+   "kind": "click",
+   "label": "Simular sensor 20 min",
+   "box": {
+    "x": 1056,
+    "y": 432,
+    "w": 169,
+    "h": 33
+   }
+  },
+  {
+   "shot": "d13-dist-detenido",
+   "kind": "focus",
+   "label": "detenido",
+   "box": {
+    "x": 293,
+    "y": 470,
+    "w": 607,
+    "h": 66
+   }
+  },
+  {
+   "shot": "d13-dist-detenido",
+   "kind": "focus",
+   "label": "frío",
+   "box": {
+    "x": 916,
+    "y": 378,
+    "w": 607,
+    "h": 44
+   }
+  },
+  {
+   "shot": "d13-dist-detenido",
+   "kind": "click",
+   "label": "Resolver (Calidad)",
+   "box": {
+    "x": 1232,
+    "y": 461,
+    "w": 142,
+    "h": 33
+   }
+  },
+  {
+   "shot": "d14-dist-calidad",
+   "kind": "click",
+   "label": "Aceptar",
+   "box": {
+    "x": 1145,
+    "y": 616,
+    "w": 77,
+    "h": 33
+   }
+  },
+  {
+   "shot": "m05-transportista-firma",
+   "kind": "focus",
+   "label": "firma",
+   "box": {
+    "x": 29,
+    "y": 540,
+    "w": 332,
+    "h": 180
+   }
+  },
+  {
+   "shot": "m05-transportista-firma",
+   "kind": "click",
+   "label": "Cerrar entrega",
+   "box": {
+    "x": 29,
+    "y": 788,
+    "w": 332,
+    "h": 48
+   }
+  },
+  {
+   "shot": "d15-dist-liberado",
+   "kind": "click",
+   "label": "Trazabilidad y retiro",
+   "box": {
+    "x": 10,
+    "y": 290,
+    "w": 228,
+    "h": 37
+   }
+  },
+  {
+   "shot": "d16-traza-buscar",
+   "kind": "click",
+   "label": "Rastrear",
+   "box": {
+    "x": 500,
+    "y": 214,
+    "w": 193,
+    "h": 30
+   }
+  },
+  {
+   "shot": "d17-traza",
+   "kind": "focus",
+   "label": "flujo",
+   "box": {
+    "x": 293,
+    "y": 351,
+    "w": 1230,
+    "h": 164
+   }
+  },
+  {
+   "shot": "d17-traza",
+   "kind": "click",
+   "label": "Iniciar retiro (RS-07)",
+   "box": {
+    "x": 708,
+    "y": 558,
+    "w": 193,
+    "h": 30
+   }
+  },
+  {
+   "shot": "d19-retiro-cerrado",
+   "kind": "focus",
+   "label": "cerrado",
+   "box": {
+    "x": 276,
+    "y": 622,
+    "w": 1264,
+    "h": 316
+   }
+  },
+  {
+   "shot": "d19-retiro-cerrado",
+   "kind": "click",
+   "label": "Bitácora",
+   "box": {
+    "x": 10,
+    "y": 366,
+    "w": 228,
+    "h": 37
+   }
+  },
+  {
+   "shot": "d20-bitacora",
+   "kind": "focus",
+   "label": "integridad",
+   "box": {
+    "x": 276,
+    "y": 85,
+    "w": 1264,
+    "h": 105
+   }
+  }
+ ],
+ "signature": {
+  "box": {
+   "x": 29,
+   "y": 540,
+   "w": 332,
+   "h": 180
+  },
+  "points": [
+   [
+    59,
+    639
+   ],
+   [
+    64,
+    631
+   ],
+   [
+    68,
+    623
+   ],
+   [
+    73,
+    615
+   ],
+   [
+    77,
+    608
+   ],
+   [
+    82,
+    603
+   ],
+   [
+    86,
+    598
+   ],
+   [
+    91,
+    595
+   ],
+   [
+    95,
+    593
+   ],
+   [
+    100,
+    592
+   ],
+   [
+    104,
+    592
+   ],
+   [
+    109,
+    594
+   ],
+   [
+    113,
+    597
+   ],
+   [
+    118,
+    601
+   ],
+   [
+    122,
+    606
+   ],
+   [
+    127,
+    612
+   ],
+   [
+    132,
+    619
+   ],
+   [
+    136,
+    626
+   ],
+   [
+    141,
+    633
+   ],
+   [
+    145,
+    641
+   ],
+   [
+    150,
+    648
+   ],
+   [
+    154,
+    655
+   ],
+   [
+    159,
+    661
+   ],
+   [
+    163,
+    667
+   ],
+   [
+    168,
+    672
+   ],
+   [
+    172,
+    675
+   ],
+   [
+    177,
+    678
+   ],
+   [
+    181,
+    680
+   ],
+   [
+    186,
+    680
+   ],
+   [
+    190,
+    679
+   ],
+   [
+    195,
+    677
+   ],
+   [
+    200,
+    674
+   ],
+   [
+    204,
+    671
+   ],
+   [
+    209,
+    666
+   ],
+   [
+    213,
+    661
+   ],
+   [
+    218,
+    655
+   ],
+   [
+    222,
+    648
+   ],
+   [
+    227,
+    642
+   ],
+   [
+    231,
+    636
+   ],
+   [
+    236,
+    630
+   ],
+   [
+    240,
+    624
+   ],
+   [
+    245,
+    619
+   ],
+   [
+    249,
+    614
+   ],
+   [
+    254,
+    610
+   ],
+   [
+    258,
+    607
+   ],
+   [
+    263,
+    605
+   ],
+   [
+    268,
+    604
+   ],
+   [
+    272,
+    604
+   ],
+   [
+    277,
+    605
+   ],
+   [
+    281,
+    607
+   ],
+   [
+    286,
+    610
+   ],
+   [
+    290,
+    613
+   ],
+   [
+    295,
+    617
+   ],
+   [
+    299,
+    622
+   ],
+   [
+    304,
+    627
+   ],
+   [
+    308,
+    632
+   ],
+   [
+    313,
+    638
+   ],
+   [
+    317,
+    643
+   ],
+   [
+    322,
+    648
+   ],
+   [
+    326,
+    653
+   ],
+   [
+    331,
+    657
+   ]
+  ]
+ }
+}

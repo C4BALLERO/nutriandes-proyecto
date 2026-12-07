@@ -1,0 +1,51 @@
+1
+00:00:00,900 --> 00:00:03,622
+Setenta y dos horas.
+
+2
+00:00:03,922 --> 00:00:08,036
+Es lo que dura la leche cruda antes de perderse.
+
+3
+00:00:08,286 --> 00:00:15,904
+En ese tiempo hay que recogerla, analizarla, producir, enfriar, despachar… y cobrar.
+
+4
+00:00:16,154 --> 00:00:21,084
+Basta una falla en la cadena, y todo se convierte en merma.
+
+5
+00:00:22,334 --> 00:00:25,776
+Por eso creamos NutriSCM.
+
+6
+00:00:25,876 --> 00:00:31,982
+La cadena de suministro de NutriAndes, conectada de punta a punta con su ERP.
+
+7
+00:00:32,532 --> 00:00:37,942
+Sabe qué productor entrega cada litro, y le paga por su calidad.
+
+8
+00:00:38,192 --> 00:00:44,082
+Calcula cuánto producir, sin pasar la leche disponible ni la vida útil.
+
+9
+00:00:44,332 --> 00:00:50,486
+Vigila el frío en cada ruta, y detiene la carga antes de que llegue al cliente.
+
+10
+00:00:50,736 --> 00:00:56,218
+Y rastrea cualquier lote, de la finca al cliente, en minutos.
+
+11
+00:00:56,668 --> 00:01:03,422
+Funciona sin señal. Sin papeles. Sin duplicados.
+
+12
+00:01:04,372 --> 00:01:09,638
+NutriSCM. Cada litro, en su lugar.
+
+13
+00:01:09,838 --> 00:01:12,896
+Solicita una demostración.

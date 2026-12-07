@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NutriSCM · NutriAndes</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%231d3f91'/><path d='M6 22h20M9 22V12l7-5 7 5v10' stroke='%23f6f1e4' stroke-width='2.4' fill='none' stroke-linejoin='round'/></svg>">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <aside class="side" id="side" hidden>
+    <div class="brand"><span class="logo" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.62l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg></span><div><b>NutriSCM</b><small>Cadena de suministro</small></div></div>
+    <nav id="nav"></nav>
+    <div class="side-foot" id="erpfoot"></div>
+  </aside>
+  <div class="main" id="main" hidden>
+    <header class="top">
+      <button class="menu-btn icon-only" id="menuBtn" aria-label="Abrir menú" data-ic="1"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+      <h1 id="title">Torre de control</h1>
+      <div class="top-right"><span class="erpbar" id="erpbar"></span><span class="today" id="who"></span><button id="logout">Salir</button></div>
+    </header>
+    <main id="view" class="view"></main>
+  </div>
+  <div id="loginBox"></div>
+  <div id="modal" class="modal" hidden></div>
+  <div id="toasts" class="toasts" role="status" aria-live="polite"></div>
+  <script src="/icons.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

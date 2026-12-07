@@ -1,0 +1,25 @@
+✔ Pronóstico: elige el método de menor WAPE y sigue el patrón semanal (2.1253ms)
+✔ Plan: P = mín(necesidad, leche ÷ b, vida útil), como en el diseño (257.1165ms)
+✔ RS-03: la leche disponible recorta la propuesta (242.4324ms)
+✔ RS-03/RS-04 también limitan el ajuste manual del planificador (251.9948ms)
+✔ RS-08: aprobar el plan solo crea borradores en el ERP, con clave de idempotencia (241.6996ms)
+✔ RS-01: no se programa a un productor inhabilitado o con documentos vencidos (233.2053ms)
+✔ RS-02: temperatura alta deja la recolección Observada; datos obligatorios; reenvío sin conexión idempotente (240.1066ms)
+✔ Calificación del productor y factor de pago (230.9001ms)
+✔ RS-05: punto de reorden crea una sola compra en borrador (230.5818ms)
+✔ RS-04: unidades que no se venderían antes del 70 % de vida útil (241.3348ms)
+✔ RS-06: 15 min fuera de rango detiene el viaje, pide revisión y bloquea el POD (248.8909ms)
+✔ Capacidad del vehículo y secuencia de paradas (230.8672ms)
+✔ Seguridad: contraseña con scrypt y bloqueo tras 5 intentos (401.4375ms)
+✔ Seguridad: cifrado por campo y datos enmascarados para quien no liquida (230.8859ms)
+✔ Seguridad: la bitácora encadenada detecta alteraciones (0.3068ms)
+✔ Seguridad: eventos del ERP solo con firma HMAC válida y reciente (0.4421ms)
+✔ Eventos del ERP: idempotentes y vinculan la recolección con su lote (235.6787ms)
+ℹ tests 17
+ℹ suites 0
+ℹ pass 17
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3624.4709

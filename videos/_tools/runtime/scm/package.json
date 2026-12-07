@@ -1,0 +1,9 @@
+{
+  "name": "nutri-scm",
+  "version": "1.0.0",
+  "description": "NutriSCM: gestión de la cadena de suministro de NutriAndes integrada con NutriERP (RS-01 a RS-08).",
+  "main": "server.js",
+  "private": true,
+  "scripts": { "start": "node server.js", "test": "node --test test/scm.test.js" },
+  "engines": { "node": ">=20" }
+}

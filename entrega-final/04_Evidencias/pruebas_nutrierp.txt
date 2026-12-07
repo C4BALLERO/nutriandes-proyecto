@@ -1,0 +1,25 @@
+✔ RN-01: lote recibido nace en Cuarentena (2.0946ms)
+✔ RN-01/02: certificado conforme libera; no conforme no se aprueba; rechazo exige motivo (1.9128ms)
+✔ Seguridad: preventista no aprueba certificados ni autoriza excepciones (2.4379ms)
+✔ RN-05: mora bloquea; excepción del Jefe de ventas permite confirmar (8.1359ms)
+✔ RN-05: cliente sin crédito (límite 0) es rechazado por límite (5.4002ms)
+✔ RN-02/03: FEFO reserva YG-2611-B antes que YG-2611-A y nunca YG-2611-C (cuarentena) (1.1287ms)
+✔ RN-06: sin POD no se entrega ni factura; con POD sí; plan consolida carga (1.0374ms)
+✔ RN-04: alerta de vida útil para YG-2611-B, sin repetirse (0.5708ms)
+✔ Cobranza: antigüedad suma 19.340 Bs. en tramos (0.4004ms)
+✔ RN-08: costo real de producción y lote nuevo en Cuarentena (0.442ms)
+✔ SIN: sin URL informa configuración; pasarela caída deja Pendiente (18.4448ms)
+✔ Mermas: solo se da de baja un lote vencido o rechazado; registra el valor (0.9636ms)
+✔ FEFO no reserva lotes vencidos aunque estén Liberados (0.3137ms)
+✔ Trazabilidad: del lote de yogur producido hasta el cliente (0.5948ms)
+✔ Aviso al preventista cuando su pedido queda bloqueado (sin repetir) (0.428ms)
+✔ Reintento automático de facturas pendientes en la pasarela (3.0235ms)
+✔ Alta de cliente valida NIT y duplicados (0.73ms)
+ℹ tests 17
+ℹ suites 0
+ℹ pass 17
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 137.4742

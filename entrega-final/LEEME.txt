@@ -1,0 +1,27 @@
+NutriAndes S.R.L. - Entrega final
+Gestión de Sistemas de Información (MIS) - Universidad Privada del Valle
+
+01_PETI_NutriAndes_v1.0 (.docx / .pdf)
+    PETI completo: estrategia de TI 2027-2029 basada en NutriERP y plan de
+    implementación y operación del nuevo sistema SCM (sección 10).
+
+02_NutriSCM_Analisis_Diseno_Implementacion (.docx / .pdf)
+    Sistema SCM implementado: elección CRM o SCM, análisis (requisitos, casos de uso,
+    reglas), diseño (datos, integración, interfaces, seguridad) e implementación
+    (decisiones, código, pruebas, pantallas, puesta en producción).
+
+03_Codigo
+    nutri-erp   NutriERP con el módulo puente de integración (src/bridge.js)
+    nutri-scm   NutriSCM: web de oficina, app móvil sin conexión, reglas RS-01 a RS-08
+    iniciar.bat arranca ambos en Windows (requiere Node.js 20 o superior)
+    Pruebas: "node --test test/rules.test.js" (nutri-erp) y "node --test test/scm.test.js" (nutri-scm)
+
+04_Evidencias
+    capturas/                 pantallas reales del sistema (tema andino)
+    pruebas_nutriscm.txt      17 pruebas aprobadas
+    pruebas_nutrierp.txt      17 pruebas aprobadas
+    prueba_integrada.txt      27 verificaciones de punta a punta, aprobada
+    prueba_integrada.js       script de la prueba (ERP en 18069 y SCM en 18070)
+
+05_Anexos
+    Diseño previo de NutriSCM y borrador v0.1 del PETI.

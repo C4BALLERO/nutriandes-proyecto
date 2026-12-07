@@ -1,0 +1,126 @@
+{
+ "d01-login": {
+  "ox": 180,
+  "kind": "desk"
+ },
+ "d02-login-filled": {
+  "ox": 180,
+  "kind": "desk"
+ },
+ "d03-torre": {
+  "ox": 0,
+  "kind": "desk"
+ },
+ "d04-acopio": {
+  "ox": 0,
+  "kind": "desk"
+ },
+ "d05-acopio-enviada": {
+  "ox": 0,
+  "kind": "desk"
+ },
+ "d06-acopio-lote": {
+  "ox": 0,
+  "kind": "desk"
+ },
+ "d07-plan": {
+  "ox": 0,
+  "kind": "desk"
+ },
+ "d08-plan-version": {
+  "ox": 0,
+  "kind": "desk"
+ },
+ "d09-plan-aprobado": {
+  "ox": 0,
+  "kind": "desk"
+ },
+ "d10-inventario": {
+  "ox": 0,
+  "kind": "desk"
+ },
+ "d11-dist-nuevo": {
+  "ox": 0,
+  "kind": "desk"
+ },
+ "d12-dist-viaje": {
+  "ox": 0,
+  "kind": "desk"
+ },
+ "d13-dist-detenido": {
+  "ox": 0,
+  "kind": "desk"
+ },
+ "d14-dist-calidad": {
+  "ox": 0,
+  "kind": "desk"
+ },
+ "d15-dist-liberado": {
+  "ox": 0,
+  "kind": "desk"
+ },
+ "d16-traza-buscar": {
+  "ox": 0,
+  "kind": "desk"
+ },
+ "d17-traza": {
+  "ox": 0,
+  "kind": "desk"
+ },
+ "d18-retiro": {
+  "ox": 0,
+  "kind": "desk"
+ },
+ "d19-retiro-cerrado": {
+  "ox": 0,
+  "kind": "desk"
+ },
+ "d20-bitacora": {
+  "ox": 0,
+  "kind": "desk"
+ },
+ "d21-torre-final": {
+  "ox": 0,
+  "kind": "desk"
+ },
+ "e01-erp-borrador": {
+  "ox": 0,
+  "kind": "desk"
+ },
+ "e02-erp-confirmado": {
+  "ox": 0,
+  "kind": "desk"
+ },
+ "e03-erp-lotes": {
+  "ox": 0,
+  "kind": "desk"
+ },
+ "e04-erp-produccion": {
+  "ox": 0,
+  "kind": "desk"
+ },
+ "m01-recolector": {
+  "ox": 0,
+  "kind": "phone"
+ },
+ "m02-recolector-lleno": {
+  "ox": 0,
+  "kind": "phone"
+ },
+ "m03-recolector-observada": {
+  "ox": 0,
+  "kind": "phone"
+ },
+ "m04-transportista": {
+  "ox": 0,
+  "kind": "phone"
+ },
+ "m05-transportista-firma": {
+  "ox": 0,
+  "kind": "phone"
+ },
+ "m06-transportista-entregado": {
+  "ox": 0,
+  "kind": "phone"
+ }
+}

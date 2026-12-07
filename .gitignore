@@ -1,0 +1,27 @@
+# Dependencias
+node_modules/
+
+# Datos de ejecución (las apps los regeneran desde src/seed.js al arrancar)
+data/
+
+# Llave de firma del APK: privada, nunca al repositorio
+keystore.properties
+*.jks
+*.keystore
+
+# Salidas intermedias
+nutri-scm-movil/build/
+videos/**/r/
+videos/**/renders/
+videos/**/assets/master.wav
+
+# Videos finales y ZIP de entrega: se publican como archivos del release (superan el límite de GitHub)
+videos/final/*.mp4
+*.zip
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+.claude/settings.local.json
