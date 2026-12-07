@@ -14,7 +14,11 @@ Proyecto académico (UNIVALLE). Equipo: Nicole Patiño y Joel Illanes.
 
 ## Iniciar las aplicaciones
 
-Requiere Node.js 18 o superior.
+Requiere Node.js 20 o superior.
+
+**Con un clic:** abra `INICIAR_NutriAndes.bat`. Inicia NutriERP y NutriSCM en sus propias ventanas, espera a que respondan, los abre en el navegador y muestra la dirección para el teléfono. Para detenerlos, cierre esas dos ventanas.
+
+A mano, en dos terminales:
 
 ```powershell
 cd nutri-erp; npm start
